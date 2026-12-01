@@ -1,1 +1,1 @@
-This was intended to be a brush up on data structures in C.
+The goal of this repository is to show that I am still able to implement data structures such as linked lists in C using dynamic memory management. I wanted to show employers that I am still able to work with C and implement code that is normally abstracted to show that I able to work in both a scripting language paradigm and as well as a C paradigm.
